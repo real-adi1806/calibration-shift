@@ -4,6 +4,7 @@ title: "calibration-shift: check and correct a risk model's calibration when the
 authors:
   - family-names: Krishnan
     given-names: Adithya
+    orcid: "https://orcid.org/0009-0009-5657-8227"
 version: 0.1.0
 date-released: 2026-10-25
 license: MIT
