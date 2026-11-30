@@ -8,7 +8,7 @@
 This package measures that, and corrects the part that can be corrected with one number.
 
 On a public retinal-imaging benchmark, a model with an AUC of 0.89 predicted 39% more risk
-than existed, and 5.5 times too much at a 10% screening prevalence. AUC only measures ranking,
+than existed, and in a simulated population at 10% prevalence, 5.5 times too much. AUC only measures ranking,
 so it cannot see this at all. `calshift` reports the full calibration picture next to the AUC,
 applies the standard one-number correction (the prevalence where you deploy), and tells you
 honestly what that correction leaves behind.
@@ -118,7 +118,10 @@ $ calshift simulate examples/cimt_heldout.csv --source-prevalence 0.7314 --targe
   0.5000   0.7191   0.6948 to 0.7447     1.39 x        0.2037   0.9089
 ```
 
-At 10% prevalence, the uncorrected model over-predicts risk by 5.5 times.
+In a simulated population at 10% prevalence, the uncorrected model over-predicts risk by 5.5 times. The
+interval keeps the number of cases fixed in every draw, so it shows how much the result depends on which
+patients are drawn, not the chance variation in how many cases a real population of that size would
+have. A real screening sample would give a wider interval.
 
 ---
 
